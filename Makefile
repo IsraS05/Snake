@@ -1,6 +1,6 @@
 CC = gcc
 CFLAGS = -Wall -g -IC:/msys64/mingw64/include/SDL2
-LIBS = -LC:/msys64/mingw64/lib -lmingw32 -lSDL2main -lSDL2 -mwindows
+LIBS = -LC:/msys64/mingw64/lib -lmingw32 -lSDL2main -lSDL2 -lSDL2_ttf -mwindows
 
 all: snake.exe
 
@@ -15,3 +15,4 @@ snake.o: snake.c snake.h
 
 clean:
 	del /Q *.o snake.exe
+
