@@ -153,7 +153,11 @@ int main(int argc, char* argv[]) {
 
         SDL_RenderPresent(renderer);
 
-        SDL_Delay(150);
+        int baseDelay = 150; // vitesse initiale
+        int speed = baseDelay - (score / 50) * 10; // réduire le délai tous les 50 points
+        if (speed < 50) speed = 50; // vitesse minimum
+        SDL_Delay(speed);
+
     }
 
     // Nettoyage
