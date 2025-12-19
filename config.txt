@@ -1,0 +1,7 @@
+body_color=255,27,127
+
+head_color=71,62,0
+
+size=42
+
+speed=10
